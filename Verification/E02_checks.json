@@ -1,0 +1,41 @@
+{
+  "revision": "ALFA 1.0 / E02",
+  "KiCad": "10.0.8",
+  "board_sha256": "229a3c7a398a88dc0f7318d892885bb2565cab1379381e9cb89033eeb5400c06",
+  "routed_from": 190,
+  "unconnected": 0,
+  "drc": 0,
+  "schematic_parity": 0,
+  "erc": 0,
+  "footprints": 38,
+  "pads": 302,
+  "board_pad_connectivity": "All pads of each multi-pad net mutually reachable",
+  "via_centers_on_pad": 0,
+  "segments": 1678,
+  "vias": 210,
+  "layer_segment_counts": {
+    "F.Cu": 869,
+    "B.Cu": 749,
+    "In1.Cu": 5,
+    "In2.Cu": 55
+  },
+  "through_vias": true,
+  "non_45_segments_tolerance_3um": 0,
+  "connector_pads_geometry_unchanged_vs_E01": {
+    "J1": 64,
+    "J2": 39,
+    "J3": 3,
+    "J4": 6,
+    "J5": 2
+  },
+  "PCB_device_pins_checked": 44,
+  "rtl_ucf_physical_user_pins_checked": 34,
+  "ata_byte_swap_bits_checked": 16,
+  "clock_period_ns": 138,
+  "logic_RTL_checks_per_run": 4530,
+  "logic_RTL_runs": 3,
+  "logic_generic_gate_netlist_runs": 1,
+  "ISE_fit": false,
+  "JEDEC_generated": false,
+  "hardware_tested": false
+}

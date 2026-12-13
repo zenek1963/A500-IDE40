@@ -1,0 +1,35 @@
+{
+  "reference_B": "https://github.com/captain-amygdala/pistorm/blob/main/PiStormRevB_ascii.zip",
+  "PcbDoc_SHA256": "9c4c12fcbdf5e70d5e353a19bb22547622196f04eb8d25370b9c87320b803399",
+  "reference_X": "PiStorm X A500 ALFA Rev.1.2 / J1 and J2",
+  "coordinate_origin": "top left of IDE carrier outline, X right, Y down",
+  "checks": {
+    "B": {
+      "DIP64_pads_matched": 64,
+      "GPIO_pads_confirmed_on_left": 40,
+      "right_edge_of_top_board_mm": 28.343,
+      "IDC_body_left_clearance_mm": 9.037,
+      "IDC_mating_face_beyond_top_PCB_mm": 17.937,
+      "GPIO_x_range_mm": [
+        -2.697,
+        -0.157
+      ],
+      "clearance_to_nearest_IDE_pad_mm": 3.807,
+      "clearance_to_entire_IDE_courtyard_mm": 3.262
+    },
+    "X": {
+      "DIP64_pads_matched": 64,
+      "GPIO_pads_confirmed_on_left": 40,
+      "right_edge_of_top_board_mm": 28.465,
+      "IDC_body_left_clearance_mm": 8.915,
+      "IDC_mating_face_beyond_top_PCB_mm": 17.815,
+      "GPIO_x_range_mm": [
+        -3.92,
+        -1.38
+      ],
+      "clearance_to_nearest_IDE_pad_mm": 3.685,
+      "clearance_to_entire_IDE_courtyard_mm": 3.14
+    }
+  },
+  "scope": "PCB contours, CPU pin registration and GPIO pad positions, in XY only"
+}

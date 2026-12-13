@@ -1,0 +1,24 @@
+PASS address ownership, local byte lane, serial ID
+PASS task file, alternate control, unsupported lane
+PASS 512-byte sector write/read at the external bus
+PASS IORDY read/write stretching and held host cycle
+PASS IRQ status, mask, acknowledgement and open-drain release
+PASS short inter-cycle gap and reset recovery
+PASS: 4530 checks, CLK7 half-period 70 ns, host phase 8 ns
+Firmware/sim/tb_a500_ide.sv:166: $finish called at 568883000 (1ps)
+PASS address ownership, local byte lane, serial ID
+PASS task file, alternate control, unsupported lane
+PASS 512-byte sector write/read at the external bus
+PASS IORDY read/write stretching and held host cycle
+PASS IRQ status, mask, acknowledgement and open-drain release
+PASS short inter-cycle gap and reset recovery
+PASS: 4530 checks, CLK7 half-period 69 ns, host phase 21 ns
+Firmware/sim/tb_a500_ide.sv:166: $finish called at 560758000 (1ps)
+PASS address ownership, local byte lane, serial ID
+PASS task file, alternate control, unsupported lane
+PASS 512-byte sector write/read at the external bus
+PASS IORDY read/write stretching and held host cycle
+PASS IRQ status, mask, acknowledgement and open-drain release
+PASS short inter-cycle gap and reset recovery
+PASS: 4530 checks, CLK7 half-period 71 ns, host phase 12 ns
+Firmware/sim/tb_a500_ide.sv:166: $finish called at 577008000 (1ps)

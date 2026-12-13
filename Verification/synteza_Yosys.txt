@@ -1,0 +1,33 @@
+Yosys 0.52 · synteza ogólna
+read_verilog a500_ide.v
+synth -top a500_ide -noabc
+check -assert
+stat
+
+3. Executing CHECK pass (checking for obvious problems).
+Checking module a500_ide...
+Found and reported 0 problems.
+
+4. Printing statistics.
+
+=== a500_ide ===
+
+   Number of wires:                209
+   Number of wire bits:            313
+   Number of public wires:          66
+   Number of public wire bits:      81
+   Number of ports:                 34
+   Number of port bits:             34
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                216
+     $_AND_                         47
+     $_DFFE_PN0N_                    1
+     $_DFFE_PN0P_                   15
+     $_DFF_PN0_                      5
+     $_MUX_                         11
+     $_NOT_                         52
+     $_OR_                          83
+     $_XOR_                          2
+
