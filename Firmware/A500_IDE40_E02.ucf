@@ -1,0 +1,39 @@
+# E02 physical PCB pinout for XC9572XL-10-VQ44. Vendor fitting pending.
+# Port names match the schematic nets. Dedicated JTAG, power and ground excluded.
+NET "A23" LOC = "P1";
+NET "A22" LOC = "P2";
+NET "A21" LOC = "P3";
+NET "A20" LOC = "P5";
+NET "A19" LOC = "P6";
+NET "A18" LOC = "P7";
+NET "A17" LOC = "P8";
+NET "A16" LOC = "P12";
+NET "A15" LOC = "P13";
+NET "A14" LOC = "P14";
+NET "A13" LOC = "P16";
+NET "A12" LOC = "P18";
+NET "A1" LOC = "P19";
+NET "A4" LOC = "P20";
+NET "nAS" LOC = "P21";
+NET "nUDS" LOC = "P22";
+NET "nLDS" LOC = "P23";
+NET "RW" LOC = "P27";
+NET "D15" LOC = "P28";
+NET "ATA_INTRQ" LOC = "P29";
+NET "ATA_IORDY" LOC = "P30";
+NET "nDTACK_CTL" LOC = "P31";
+NET "nOVR_CTL" LOC = "P32";
+NET "nRESET" LOC = "P33";
+NET "nINT2_CTL" LOC = "P34";
+NET "nDDLO_OE" LOC = "P36";
+NET "nDDHI_OE" LOC = "P37";
+NET "nSTAT_OE" LOC = "P38";
+NET "STAT7" LOC = "P39";
+NET "nDIOW_DRV" LOC = "P40";
+NET "nDIOR_DRV" LOC = "P41";
+NET "nCS0_DRV" LOC = "P42";
+NET "CLK7" LOC = "P43";
+NET "nCS1_DRV" LOC = "P44";
+
+NET "CLK7" TNM_NET = "CLK7_GRP";
+TIMESPEC "TS_CLK7" = PERIOD "CLK7_GRP" 138 ns HIGH 50%;

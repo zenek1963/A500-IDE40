@@ -1,0 +1,19 @@
+# XC9572XL · zbuduj JED / build the JED
+
+**A500 IDE40 · ALFA 1.0 E02 · Xilinx ISE 14.7**
+
+## Polski
+
+1. Pobierz [źródła CPLD E02 w ZIP](../RetroZen_A500_IDE40_E02_XC9572XL.zip) albo sklonuj repozytorium i zapisz identyfikator źródłowego commita poleceniem `git rev-parse HEAD`. Rozpakuj ZIP. Uruchom ISE 14.7 z obsługą XC9500XL. Wersję pierwszej próby zbuduj z dostarczonym UCF.
+2. W Project Navigator otwórz **Firmware/A500_IDE40_E02.xise**. Sprawdź **XC9572XL, VQ44, -10**, moduł główny **a500_ide** i przypisany plik **A500_IDE40_E02.ucf**. Wybierz **Synthesize – XST**, **Implement Design → Fit**, a następnie **Generate Programming File**. Na Linuksie alternatywnie załaduj środowisko ISE i uruchom w katalogu Firmware polecenie `xtclsh build_ise.tcl`. Skrypt zapisuje **a500_ide.jed** i raporty w **Firmware/build_ise/**. Przy pracy z GUI znajdziesz je w katalogu roboczym ISE.
+3. Porównaj wszystkie **34 piny użytkowe** z [tabelą VQ44](XC9572XL_VQ44_E02_pinout.csv). Sprawdź P43 jako CLK7, wykorzystanie makrokomórek i iloczynów logicznych, reset i synchronizatory IORDY oraz INTRQ. W analizie czasowej sprawdź okres CLK7 **138 ns**, najdłuższe opóźnienie adres → /OVR oraz raportowane czasy dla /DTACK i strobów ATA. Zapisz zastosowane i pominięte ograniczenia, ostrzeżenia i ścieżki bez ograniczeń. Podaj wartości, które ISE faktycznie wyliczyło.
+4. Spakuj wynik do **A500_IDE40_E02_ISE.zip**. Dołącz JED z tej kompilacji, raport syntezy i fittera, listę przypisań pinów, raport czasowy oraz log. Dodaj krótki plik tekstowy z wersją ISE, systemem, identyfikatorem commita lub nazwą archiwum E02, wynikiem fit/timing oraz sumą SHA-256 pliku JED. Jeśli próba się zatrzyma, spakuj dostępne raporty z pierwszym błędem. W przypadku zmian w RTL lub UCF dołącz diff.
+5. Otwórz [zgłoszenie dla testerów](https://github.com/zenek1963/A500-IDE40/issues/1), przeciągnij ZIP do pola **Leave a comment** i opublikuj komentarz. To wystarczy do przekazania wyniku. Jeśli dysponujesz Amigą, opisz jej rewizję, CPU lub PiStorm, wersję Kickstart i wynik próby osobno. Samą kompilację można wykonać bez sprzętu.
+
+## English
+
+1. Download the [E02 CPLD source ZIP](../RetroZen_A500_IDE40_E02_XC9572XL.zip), or clone this repository and record the source commit with `git rev-parse HEAD`. Extract the ZIP. Use Xilinx ISE 14.7 with XC9500XL support and build the supplied UCF on the first attempt.
+2. In Project Navigator open **Firmware/A500_IDE40_E02.xise**. Confirm **XC9572XL, VQ44, -10**, top module **a500_ide**, and **A500_IDE40_E02.ucf**. Run **Synthesize – XST**, **Implement Design → Fit**, then **Generate Programming File**. Alternatively, on Linux load your ISE environment and run `xtclsh build_ise.tcl` from Firmware. The script writes **a500_ide.jed** and reports under **Firmware/build_ise/**. GUI builds use the ISE working directory.
+3. Cross-check all **34 user I/Os** against the [VQ44 table](XC9572XL_VQ44_E02_pinout.csv). Check CLK7 on P43, macrocell and product-term use, reset and the IORDY and INTRQ synchronizers. Check the **138 ns** CLK7 constraint, worst address-to-/OVR delay and reported timing for /DTACK and the ATA strobes. Record applied or ignored constraints, warnings and unconstrained paths. Quote the values reported by ISE.
+4. Create **A500_IDE40_E02_ISE.zip** with the JED from that run, synthesis and fitter reports, fitted pin list, timing report and build log. Add the ISE version, OS, source commit or E02 archive name, fit/timing status and JED SHA-256. If the build stops, include available reports and the first error. Attach a diff for any RTL/UCF changes.
+5. Attach the ZIP to **Leave a comment** on the [tester issue](https://github.com/zenek1963/A500-IDE40/issues/1) and submit. Hardware is optional for the build. If you also test the adapter in an Amiga, report the motherboard revision, CPU or PiStorm, Kickstart and hardware results separately.

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project xmlns="http://www.xilinx.com/XMLSchema" xmlns:xil_pn="http://www.xilinx.com/XMLSchema">
+  <header />
+  <version xil_pn:ise_version="14.7" xil_pn:schema_version="2" />
+  <files>
+    <file xil_pn:name="a500_ide.v" xil_pn:type="FILE_VERILOG">
+      <association xil_pn:name="BehavioralSimulation" xil_pn:seqID="1" />
+      <association xil_pn:name="Implementation" xil_pn:seqID="1" />
+    </file>
+    <file xil_pn:name="A500_IDE40_E02.ucf" xil_pn:type="FILE_UCF">
+      <association xil_pn:name="Implementation" xil_pn:seqID="0" />
+    </file>
+  </files>
+  <properties>
+    <property xil_pn:name="Device Family" xil_pn:value="XC9500XL CPLDs" xil_pn:valueState="non-default" />
+    <property xil_pn:name="Device" xil_pn:value="xc9572xl" xil_pn:valueState="non-default" />
+    <property xil_pn:name="Package" xil_pn:value="VQ44" xil_pn:valueState="non-default" />
+    <property xil_pn:name="Speed Grade" xil_pn:value="-10" xil_pn:valueState="non-default" />
+    <property xil_pn:name="Top-Level Source Type" xil_pn:value="HDL" xil_pn:valueState="non-default" />
+    <property xil_pn:name="Preferred Language" xil_pn:value="Verilog" xil_pn:valueState="non-default" />
+    <property xil_pn:name="Synthesis Tool" xil_pn:value="XST (VHDL/Verilog)" xil_pn:valueState="non-default" />
+    <property xil_pn:name="Auto Implementation Top" xil_pn:value="false" xil_pn:valueState="non-default" />
+    <property xil_pn:name="Implementation Top" xil_pn:value="Module|a500_ide" xil_pn:valueState="non-default" />
+    <property xil_pn:name="Implementation Top File" xil_pn:value="a500_ide.v" xil_pn:valueState="non-default" />
+    <property xil_pn:name="Implementation Top Instance Path" xil_pn:value="/a500_ide" xil_pn:valueState="non-default" />
+    <property xil_pn:name="Allow Unmatched LOC Constraints" xil_pn:value="false" xil_pn:valueState="non-default" />
+    <property xil_pn:name="Allow Unmatched Timing Group Constraints" xil_pn:value="false" xil_pn:valueState="non-default" />
+  </properties>
+  <bindings />
+  <libraries />
+  <autoManagedFiles />
+</project>
